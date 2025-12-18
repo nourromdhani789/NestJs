@@ -1,4 +1,3 @@
-// src/employees/employee.entity.ts
 import { Entity, ObjectIdColumn, Column, BeforeInsert, BeforeUpdate } from 'typeorm';
 
 @Entity()
@@ -15,7 +14,6 @@ export class Employee {
   @Column()
   hourlyRate: number;
 
-  // 🔹 Validation dates
   @BeforeInsert()
   @BeforeUpdate()
   validateDates() {
